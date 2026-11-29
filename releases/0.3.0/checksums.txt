@@ -1,0 +1,6 @@
+7bfa556de4df6b31879b8bcfe439708c4430e13a16ffe1aeabe870704b90046a  callbrifel-0.3.0-darwin-arm64.dmg
+2704a9180cd6b6e9368adf570be32e69fefcbc9a36b1c0bbdb20ae97145a6056  callbrifel-0.3.0-darwin-arm64.app.zip
+02b507893b78ecd1716c3db647f21a31d315e2d68adf2204fd722b8c20dc84d1  callbrifel-0.3.0-darwin-amd64.dmg
+806e4d159a3b196e49547b9dc2445d182bc071136374ea4f0e7c7140ca6cf183  callbrifel-0.3.0-darwin-amd64.app.zip
+51db99854ece5454ddc9227ce7008b2fabba3ced8b0d7c2ec5bba514ca0d88aa  callbrifel-0.3.0-windows-amd64-installer.exe
+2c45d8e24f4a09da57daf81e15c1446fb5f1aaf0f6a8bb02a9ceb606a4523c9f  callbrifel-0.3.0-windows-amd64.zip
