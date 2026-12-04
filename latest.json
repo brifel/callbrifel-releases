@@ -1,76 +1,114 @@
 {
   "schemaVersion": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "channel": "stable",
-  "name": "CallBrifel v0.3.0",
-  "published_at": "2026-11-29T15:12:31Z",
-  "publishedAt": "2026-11-29T15:12:31Z",
+  "name": "CallBrifel v0.4.0",
+  "published_at": "2026-12-04T16:40:48Z",
+  "publishedAt": "2026-12-04T16:40:48Z",
   "minimum_supported_version": "0.1.0",
   "mandatory": false,
-  "release_notes": "Initial CallBrifel v0.3.0 cross-platform testing release (macOS Apple Silicon, macOS Intel, Windows x64).",
-  "notes": "Initial CallBrifel v0.3.0 cross-platform testing release (macOS Apple Silicon, macOS Intel, Windows x64).",
+  "signature_algo": "ed25519",
+  "public_key_id": "cdfb9e6d3ad3c236",
+  "release_notes": "CallBrifel v0.4.0 cross-platform release (macOS Apple Silicon, macOS Intel, Windows x64).",
+  "notes": "CallBrifel v0.4.0 cross-platform release (macOS Apple Silicon, macOS Intel, Windows x64).",
   "platforms": {
     "darwin-arm64": {
-      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-arm64.app.zip",
-      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-arm64.dmg",
-      "sha256": "2704a9180cd6b6e9368adf570be32e69fefcbc9a36b1c0bbdb20ae97145a6056",
-      "installer_sha256": "7bfa556de4df6b31879b8bcfe439708c4430e13a16ffe1aeabe870704b90046a",
-      "filename": "callbrifel-0.3.0-darwin-arm64.app.zip",
-      "installer_filename": "callbrifel-0.3.0-darwin-arm64.dmg",
-      "size": 8208720
+      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-arm64.app.zip",
+      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-arm64.dmg",
+      "sha256": "1cfab335413355fe5155942cb71b098e5befb48fc601b7fa89d9689ca3e54a92",
+      "installer_sha256": "7d3d6be1d43c305399bbdeddf741dc8bb19dee291d90cf0ad86b0d882dfd040d",
+      "filename": "callbrifel-0.4.0-darwin-arm64.app.zip",
+      "installer_filename": "callbrifel-0.4.0-darwin-arm64.dmg",
+      "size": 8552106,
+      "signatureAlgo": "ed25519",
+      "signature": "ppPgPmdYqu4nHtCfcRzm/wdmWCdcsmphTKkyVGOmC8vx07jj1DrnXobzdOYjxuNJJAhFzKSFP6IbtW83RWq5AQ==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "ppPgPmdYqu4nHtCfcRzm/wdmWCdcsmphTKkyVGOmC8vx07jj1DrnXobzdOYjxuNJJAhFzKSFP6IbtW83RWq5AQ=="
+      }
     },
     "darwin-amd64": {
-      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-amd64.app.zip",
-      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-amd64.dmg",
-      "sha256": "806e4d159a3b196e49547b9dc2445d182bc071136374ea4f0e7c7140ca6cf183",
-      "installer_sha256": "02b507893b78ecd1716c3db647f21a31d315e2d68adf2204fd722b8c20dc84d1",
-      "filename": "callbrifel-0.3.0-darwin-amd64.app.zip",
-      "installer_filename": "callbrifel-0.3.0-darwin-amd64.dmg",
-      "size": 8891801
+      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-amd64.app.zip",
+      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-amd64.dmg",
+      "sha256": "4fa868584a800694d1b6c1547b3e1266ba905d7679c0684c2183d2a9178597e7",
+      "installer_sha256": "cf76b6b381f50be67ef9d61b1692fccf5afc59a03170534038c4bd576b5bad14",
+      "filename": "callbrifel-0.4.0-darwin-amd64.app.zip",
+      "installer_filename": "callbrifel-0.4.0-darwin-amd64.dmg",
+      "size": 9274770,
+      "signatureAlgo": "ed25519",
+      "signature": "pTE4VSsYzMWdCtUT/Rtoc27LKU4PwXsXbHktXtFj9EY66IO5Nr8xHtjE1g0N1J0jQgH4hThW3Vo83tDGim1qDA==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "pTE4VSsYzMWdCtUT/Rtoc27LKU4PwXsXbHktXtFj9EY66IO5Nr8xHtjE1g0N1J0jQgH4hThW3Vo83tDGim1qDA=="
+      }
     },
     "windows-amd64": {
-      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-windows-amd64.zip",
-      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-windows-amd64-installer.exe",
-      "sha256": "2c45d8e24f4a09da57daf81e15c1446fb5f1aaf0f6a8bb02a9ceb606a4523c9f",
-      "installer_sha256": "51db99854ece5454ddc9227ce7008b2fabba3ced8b0d7c2ec5bba514ca0d88aa",
-      "filename": "callbrifel-0.3.0-windows-amd64.zip",
-      "installer_filename": "callbrifel-0.3.0-windows-amd64-installer.exe",
-      "size": 8239873
+      "download_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-windows-amd64.zip",
+      "installer_url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-windows-amd64-installer.exe",
+      "sha256": "ddb78a2dfa50dba93c0ad07e9c49aa230762b27f747b9f0267ad17eca10ac900",
+      "installer_sha256": "35686e846b04e626d5cb7649769c19bfde0091699580a7b89cdb54c707c69505",
+      "filename": "callbrifel-0.4.0-windows-amd64.zip",
+      "installer_filename": "callbrifel-0.4.0-windows-amd64-installer.exe",
+      "size": 8615089,
+      "signatureAlgo": "ed25519",
+      "signature": "aNynsHp/rbQay7aSjhYhycbgYibZ/tEOV2wbtqcFc4qtBKbXV86ldeiB5tt9GGoISeRfCC2GuGeFPHerrDBiBQ==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "aNynsHp/rbQay7aSjhYhycbgYibZ/tEOV2wbtqcFc4qtBKbXV86ldeiB5tt9GGoISeRfCC2GuGeFPHerrDBiBQ=="
+      }
     }
   },
   "artifacts": [
     {
       "platform": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-arm64.app.zip",
-      "filename": "callbrifel-0.3.0-darwin-arm64.app.zip",
+      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-arm64.app.zip",
+      "filename": "callbrifel-0.4.0-darwin-arm64.app.zip",
       "filetype": "zip",
-      "size": 8208720,
+      "size": 8552106,
       "digestAlgo": "sha256",
-      "digest": "JwSpGAzWtuk2it9XC+Muaf78vJo2scC72yCulxRaYFY=",
-      "sha256": "2704a9180cd6b6e9368adf570be32e69fefcbc9a36b1c0bbdb20ae97145a6056"
+      "digest": "HPqzNUEzVf5RVZQstxsJjlvvtI/GAbf6idlonKPlSpI=",
+      "sha256": "1cfab335413355fe5155942cb71b098e5befb48fc601b7fa89d9689ca3e54a92",
+      "signatureAlgo": "ed25519",
+      "signature": "ppPgPmdYqu4nHtCfcRzm/wdmWCdcsmphTKkyVGOmC8vx07jj1DrnXobzdOYjxuNJJAhFzKSFP6IbtW83RWq5AQ==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "ppPgPmdYqu4nHtCfcRzm/wdmWCdcsmphTKkyVGOmC8vx07jj1DrnXobzdOYjxuNJJAhFzKSFP6IbtW83RWq5AQ=="
+      }
     },
     {
       "platform": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-darwin-amd64.app.zip",
-      "filename": "callbrifel-0.3.0-darwin-amd64.app.zip",
+      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-darwin-amd64.app.zip",
+      "filename": "callbrifel-0.4.0-darwin-amd64.app.zip",
       "filetype": "zip",
-      "size": 8891801,
+      "size": 9274770,
       "digestAlgo": "sha256",
-      "digest": "gG5NFZo7GW5JVHudwkRdGCvAcRNjdOpPDnxxQMps8YM=",
-      "sha256": "806e4d159a3b196e49547b9dc2445d182bc071136374ea4f0e7c7140ca6cf183"
+      "digest": "T6hoWEqABpTRtsFUez4SZrqQXXZ5wGhMIYPSqReFl+c=",
+      "sha256": "4fa868584a800694d1b6c1547b3e1266ba905d7679c0684c2183d2a9178597e7",
+      "signatureAlgo": "ed25519",
+      "signature": "pTE4VSsYzMWdCtUT/Rtoc27LKU4PwXsXbHktXtFj9EY66IO5Nr8xHtjE1g0N1J0jQgH4hThW3Vo83tDGim1qDA==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "pTE4VSsYzMWdCtUT/Rtoc27LKU4PwXsXbHktXtFj9EY66IO5Nr8xHtjE1g0N1J0jQgH4hThW3Vo83tDGim1qDA=="
+      }
     },
     {
       "platform": "windows",
       "arch": "amd64",
-      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.3.0/callbrifel-0.3.0-windows-amd64.zip",
-      "filename": "callbrifel-0.3.0-windows-amd64.zip",
+      "url": "https://github.com/brifel/callbrifel-releases/releases/download/v0.4.0/callbrifel-0.4.0-windows-amd64.zip",
+      "filename": "callbrifel-0.4.0-windows-amd64.zip",
       "filetype": "zip",
-      "size": 8239873,
+      "size": 8615089,
       "digestAlgo": "sha256",
-      "digest": "LEXY4k9KCdpX2vgeFcFEb7XxqvD2qLsCqc62BqRSPJ8=",
-      "sha256": "2c45d8e24f4a09da57daf81e15c1446fb5f1aaf0f6a8bb02a9ceb606a4523c9f"
+      "digest": "3beKLfpQ26k8CtB+nEmqIwdisn90e58CZ60X7KEKyQA=",
+      "sha256": "ddb78a2dfa50dba93c0ad07e9c49aa230762b27f747b9f0267ad17eca10ac900",
+      "signatureAlgo": "ed25519",
+      "signature": "aNynsHp/rbQay7aSjhYhycbgYibZ/tEOV2wbtqcFc4qtBKbXV86ldeiB5tt9GGoISeRfCC2GuGeFPHerrDBiBQ==",
+      "public_key_id": "cdfb9e6d3ad3c236",
+      "signatures": {
+        "cdfb9e6d3ad3c236": "aNynsHp/rbQay7aSjhYhycbgYibZ/tEOV2wbtqcFc4qtBKbXV86ldeiB5tt9GGoISeRfCC2GuGeFPHerrDBiBQ=="
+      }
     }
   ]
 }
